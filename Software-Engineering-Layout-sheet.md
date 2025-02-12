@@ -23,6 +23,9 @@ Hotels/Airbnb individual page:
 Weather individual page:
 Shows the Weather of the city, And forecast within the whole day
 
+Crime and news:
+Shows latest news headlines for the city based on Local API's, if city has applicable Crime reports, can use API's to show them
+
 Restaurants/Food Spots individual page:
 -Highest-rated restaurants
 -Restaurants filtered by keywords
